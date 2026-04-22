@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    app:cardElevation="8dp"
+    android:layout_gravity="center"
+    tools:context=".About">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/edittext_shape">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome to Text to Speech page"
+            android:textSize="24sp"
+            android:textAlignment="center"
+            android:textColor="#4F749B"
+            android:textStyle="bold"
+            android:fontFamily="cursive"/>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:gravity="start"
+            android:hint="Enter a text"
+            android:textSize="22sp"
+            android:background="@drawable/edittext_shape"
+            android:id="@+id/texttospeech"
+            android:layout_margin="8dp"
+            android:padding="6dp"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Click to speak"
+            android:textSize="20sp"
+            android:layout_margin="10dp"
+            android:id="@+id/speakbutton"
+            android:backgroundTint="#1A761F"/>
+
+
+
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
